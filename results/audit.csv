@@ -24,7 +24,6 @@ train events,2262025
 sessions cut at the cutoff (their later events unused),17
 test sessions (started after the cutoff),327808
 test sessions with at least 2 events,68144
-test visitors who also have train events,38035
-test visitors in all,327808
+test sessions whose visitor also has train events,38035
 train events whose item has a category,0.905469656613
 items with a category before the cutoff,411807

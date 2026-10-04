@@ -231,7 +231,7 @@ def main():
              ("sessions with at least 2 events", sum(1 for x in lens if x >= 2)), ("longest session (events)", max(lens)),
              ("test cutoff (UTC)", iso(T)), ("train sessions (started before the cutoff)", len(train_ranges)), ("train events", train_events), ("sessions cut at the cutoff (their later events unused)", strad),
              ("test sessions (started after the cutoff)", len(test_all)), ("test sessions with at least 2 events", len(test)),
-             ("test visitors who also have train events", sum(1 for s, e in test_all if U[s] in train_users)), ("test visitors in all", len(test_all)),
+             ("test sessions whose visitor also has train events", sum(1 for s, e in test_all if U[s] in train_users)),
              ("train events whose item has a category", round(cat_cov, 12)), ("items with a category before the cutoff", len(cat_of))]
     print("audit done", flush=True)
 
