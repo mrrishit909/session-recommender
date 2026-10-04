@@ -1,0 +1,21 @@
+key,value
+views,2664218
+add-to-carts,68966
+transaction item rows,22457
+distinct transactions,17672
+sessions sessions,1761675
+sessions with view,1755781
+sessions with cart,43924
+sessions with order,14297
+sessions cart and order,11932
+sessions order without cart in session,2365
+"(session, item) pairs viewed",2330774
+"(session, item) pairs carted",63750
+"(session, item) pairs viewed then carted",44814
+"(session, item) pairs carted then ordered",17418
+"(session, item) pairs ordered",21794
+"(session, item) pairs ordered, carted before in session",17418
+"(session, item) pairs ordered, viewed before in session",17180
+"(session, item) pairs ordered, carted before by the visitor (any session)",19387
+"median seconds, first view to first cart (same item, session)",66.1505
+"median seconds, first cart to first order (same item, session)",235.59050000000002

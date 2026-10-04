@@ -1,0 +1,10 @@
+model,objective,slots,slots_top100,distinct_items
+pop,click,1296380,1296380,20
+pop,cart,101320,96254,20
+pop,order,43960,35168,20
+covisit,click,1296380,498664,54412
+covisit,cart,101320,68350,7705
+covisit,order,43960,28797,3025
+hybrid,click,1296380,465876,71214
+hybrid,cart,101320,62659,11776
+hybrid,order,43960,26280,5426

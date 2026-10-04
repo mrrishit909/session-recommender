@@ -1,0 +1,13 @@
+objective,bucket,target_items,hits_pop,hits_covisit,hits_hybrid
+click,top 100,2139,662,673,1745
+click,"101 to 1,000",5997,0,1950,4410
+click,"rank 1,001 and below",52556,0,8814,29683
+click,cold (no event before the cutoff),4127,0,0,1702
+cart,top 100,295,139,31,237
+cart,"101 to 1,000",614,0,51,447
+cart,"rank 1,001 and below",5233,0,124,3050
+cart,cold (no event before the cutoff),416,0,0,187
+order,top 100,149,73,13,129
+order,"101 to 1,000",293,38,30,244
+order,"rank 1,001 and below",2332,0,11,1636
+order,cold (no event before the cutoff),153,0,0,106
