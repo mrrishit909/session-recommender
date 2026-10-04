@@ -1,0 +1,31 @@
+{
+  "pulled": "2026-10-04",
+  "licence_note": "Zenodo record: CC BY 4.0; original publisher (Kaggle page): CC BY-NC-SA 4.0; the stricter is treated as binding",
+  "files": {
+    "view.tsv": {
+      "url": "https://zenodo.org/api/records/10998222/files/RetailrocketView.zip/content",
+      "member": "RetailrocketView.inter",
+      "bytes": 77196044,
+      "sha256": "82c7becebf889657063b15d3081a7ac3a92aa176c2dc6ffc0fb8f621816a81fa"
+    },
+    "addtocart.tsv": {
+      "url": "https://zenodo.org/api/records/10998222/files/RetailrocketAddtocart.zip/content",
+      "member": "RetailrocketAddtocart.inter",
+      "bytes": 2008500,
+      "sha256": "59ae21814c3c1355b03ad0a552d3ecd02eacf4e8ea2ef45ade14fd9f06f9534b"
+    },
+    "transaction.tsv": {
+      "url": "https://zenodo.org/api/records/10998222/files/RetailrocketTransaction.zip/content",
+      "member": "RetailrocketTransaction.inter",
+      "bytes": 771493,
+      "sha256": "37f6122212b155e8c411300d086d471d5381bfcef18d20d817a75d3f8eb3f561"
+    },
+    "item_category.tsv": {
+      "url": "https://zenodo.org/api/records/10998222/files/RetailrocketTransaction.zip/content",
+      "member": "RetailrocketTransaction.item (categoryid rows only)",
+      "bytes": 29322163,
+      "sha256": "cbaa36e5ee835da3a3e1084e53aa359f32c5095ac97f8baa89e2dc89330f0c6a",
+      "rows": 788214
+    }
+  }
+}
